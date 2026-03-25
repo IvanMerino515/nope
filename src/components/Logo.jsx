@@ -60,8 +60,7 @@ export default function Logo() {
 
     // ── Animación 2: about → books (esquina sup izq → centro sup)
     // La posición centrada considera la escala aplicada con transformOrigin: left top
-    const centeredLeft = window.innerWidth / 2 - (el.offsetWidth * targetScale) / 2
-
+    // Se lee offsetWidth en onEnter para garantizar que el DOM ya tiene las medidas reales
     const tl2 = gsap.timeline({
       scrollTrigger: {
         trigger: '.books-section',
@@ -71,7 +70,7 @@ export default function Logo() {
       },
     })
     tl2.to(el, {
-      left: centeredLeft,
+      left: () => window.innerWidth / 2 - (el.offsetWidth * targetScale) / 2,
       ease: 'sine.inOut',
     })
 

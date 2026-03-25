@@ -60,7 +60,7 @@ function Column({ titles, speed, steps, fontSize }) {
   const tweenRef = useRef(null)
 
   // Repeat enough to overflow viewport, then duplicate for seamless loop
-  const repeated = Array.from({ length: 20 }, () => titles).flat()
+  const repeated = Array.from({ length: 8 }, () => titles).flat()
   const doubled = [...repeated, ...repeated]
 
   useEffect(() => {
