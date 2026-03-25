@@ -91,6 +91,8 @@ export default function Logo() {
         lineHeight: 1,
         textTransform: 'uppercase',
         whiteSpace: 'nowrap',
+        WebkitBackfaceVisibility: 'hidden',
+        backfaceVisibility: 'hidden',
       }}
     >
       NOPE

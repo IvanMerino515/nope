@@ -125,6 +125,8 @@ export default function BookCarousel() {
         overflow: 'hidden',
         gap: '2vw',
         padding: '0 3vw',
+        transform: 'translateZ(0)',
+        WebkitTransform: 'translateZ(0)',
       }}
     >
       {COLUMNS.map((col, i) => (
